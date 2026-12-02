@@ -1,0 +1,2 @@
+"comparison","first_year","last_year","eligible_years","paired_steps","station_mean_C","daymet_mean_C","bias_C","bias_lower_95_C","bias_upper_95_C","pearson","rmse_C","temperature_ratio","bootstrap_replicates","seed"
+"Paired August mean temperature",2005,2025,15,15,17.0359510567297,17.3048142380423,0.26886318131257,0.205831729699666,0.337004041527624,0.993902550387112,0.299356242745565,"not applicable (Celsius temperature)",2000,9535

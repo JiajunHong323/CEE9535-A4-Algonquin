@@ -1,0 +1,2 @@
+"comparison","first_year","last_year","eligible_years","paired_steps","station_mean_C","daymet_mean_C","bias_C","bias_lower_95_C","bias_upper_95_C","pearson","rmse_C","temperature_ratio","bootstrap_replicates","seed"
+"Paired daily mean temperature",2005,2025,16,5755,4.14872284969591,4.45694439617724,0.308221546481321,0.249846811200467,0.371410903112167,0.997889232033156,0.835433543161332,"not applicable (Celsius temperature)",2000,9535

@@ -1,0 +1,34 @@
+This is a complete working R project folder, not the completed assignment.
+
+1. Extract A4_Algonquin.zip. Open RStudio and set the working directory to the
+   extracted A4_Algonquin folder (the folder containing README.md and run.sh).
+   There is no need to copy or merge files into the old starter folder.
+
+2. In the Console run:
+     source("R/setup.R")
+   This installs/restores packages and exports the real environment to renv.lock.
+   Internet is needed for this one-time setup. It may take several minutes.
+
+3. In the Console run:
+     source("R/A4_download.R")
+   This records a real, new Daymet verification request and checks the returned
+   bytes against the archived file. It does not overwrite either raw CSV.
+   The original ECCC request log is retained and new records are appended.
+
+4. In the Console run:
+     renv::load()
+     source("R/A4_analysis.R")
+   This regenerates all figures and tables offline. Also test bash run.sh
+   (macOS/Linux) or run.bat (Windows) in a terminal from this folder.
+
+5. Send renv.lock and the updated data/raw/REQUESTS.jsonl for checking.
+   They must be committed along with .Rprofile, renv/activate.R,
+   renv/settings.json, raw inputs, scripts, figures, results and documentation.
+
+6. Keep several meaningful Git commits, test a fresh clone and publish v1.0.
+   Complete the <=5-page main report and the separate Task 4 partner reproduction.
+
+The original data bytes are preserved. The project changes the instructor's
+Python layout to R/ as allowed by the handout. Setup, verification and analysis
+have not been executed in R in the assistant environment; the analysis itself
+was already run successfully by the student before this bundle was assembled.

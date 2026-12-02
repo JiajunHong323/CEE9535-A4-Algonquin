@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the original data sources listed in DATA_CARD.md."
+title: "Algonquin Park East Gate: Daymet and ECCC temperature comparison"
+type: software
+authors:
+  - family-names: Hong
+    given-names: Jiajun
+license: MIT
+abstract: "A reproducible R workflow comparing daily and August temperature at Algonquin Park East Gate, adapted from the CEE 9535 Assignment 4 starter."
